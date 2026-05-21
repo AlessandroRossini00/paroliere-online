@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "macros.h": "c",
+        "stdlib.h": "c",
+        "inet.h": "c",
+        "game.h": "c",
+        "global.h": "c",
+        "unistd.h": "c",
+        "server.h": "c"
+    }
+}
